@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p id="demo"></p>
+    <script type="module">
+      import { snames, einfo } from "./module3.js";
+      document.getElementById(
+        "demo"
+      ).innerHTML = `student name is  ${snames[1]} and employee name is ${einfo.name}`;
+    </script>
+  </body>
+</html>

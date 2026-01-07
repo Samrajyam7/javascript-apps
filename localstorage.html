@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p id="demo"></p>
+    <script>
+      localStorage.setItem("userid", 1234); //(for checking this value which Is stored in local storage, for that in output page right-click -> inspect -> application -> local storage)
+      //localStorage.clear();
+      const uid = localStorage.getItem("userid");
+      document.getElementById(
+        "demo"
+      ).innerHTML = `User id from local storage is ${uid}`;
+    </script>
+  </body>
+</html>

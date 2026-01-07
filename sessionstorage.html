@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Session Storage</title>
+  </head>
+  <body>
+    <p id="demo"></p>
+    <script>
+      sessionStorage.setItem("userid", 1234); //(for checking this value which I stored in session storage, for that in output page right-click -> inspect -> application -> session storage)
+      const uid = sessionStorage.getItem("userid");
+      document.getElementById(
+        "demo"
+      ).innerHTML = `User id from session storage is ${uid}`;
+    </script>
+  </body>
+</html>

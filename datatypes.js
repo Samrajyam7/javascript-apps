@@ -1,0 +1,24 @@
+//datatypes in java script
+var empid = 1001;
+console.log(typeof empid);
+var pemplpoyee = 2;
+console.log(typeof pemployee);
+var esi = null;
+console.log(typeof esi);
+var emobilenumber = 9347538312;
+console.log(typeof emobilenumber);
+var edesignations = ["develooper", "hr", "manager"];
+console.log(typeof edesignations);
+var esalary = 239.98;
+console.log(typeof esalary);
+var ename = "sam";
+console.log(typeof ename);
+var pf;
+console.log(typeof pf);
+var wiproto = BigInt("10495867");
+console.log(typeof wiproto);
+var pname = Symbol("LG");
+console.log(typeof pname);
+console.log(typeof pname1);
+var pname1 = Symbol("LG");
+console.log(pname == pname1);
